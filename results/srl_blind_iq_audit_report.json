@@ -1,0 +1,16 @@
+{
+  "source": "Live Geostationary L-Band Capture (1537.996 MHz, 48 kSPS)",
+  "sample_rate_hz": 48000.0,
+  "parseval_relative_error": 4.899950410443808e-16,
+  "estimated_cfo_hz": 7.8593,
+  "window_enbw_bins": {
+    "Rectangular": 1.0,
+    "Bartlett": 1.3335,
+    "Hanning": 1.5002,
+    "Hamming": 1.3629,
+    "Blackman": 1.727,
+    "Kaiser (\u03b2=6)": 1.467,
+    "Kaiser (\u03b2=10)": 1.8453,
+    "Kaiser (\u03b2=14)": 2.1614
+  }
+}
