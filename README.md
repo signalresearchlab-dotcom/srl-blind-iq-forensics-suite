@@ -25,3 +25,11 @@ An industrial-grade **RF & Baseband Signal Forensics Toolkit** built in **Python
 * `results/02_cfo_recovery_baseband_centering.png` — Before/after CFO spectral alignment plot.
 * `results/03_parseval_41window_enbw_benchmark.png` — Sidelobe leakage and ENBW benchmark plot.
 * `results/srl_blind_iq_audit_report.json` — Quantitative RF audit metrics.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
